@@ -1,0 +1,17 @@
+{
+  "name": "tail",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "dev": "tailwindcss -i ./resources/css/input.css -o ./public/css/style.css --watch",
+    "build": "tailwindcss -i ./resources/css/input.css -o ./public/css/style.css --minify"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "^4.1.11",
+    "tailwindcss": "^4.1.11"
+  }
+}
